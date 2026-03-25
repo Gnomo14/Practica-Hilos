@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documentos\\Trabajos VB\\Hilos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D4BFA8-4176-45AB-8D64-4364BDB601FB}|Hilos\\Hilos.vbproj|d:\\documentos\\trabajos vb\\hilos\\hilos\\frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C1D4BFA8-4176-45AB-8D64-4364BDB601FB}|Hilos\\Hilos.vbproj|solutionrelative:hilos\\frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D4BFA8-4176-45AB-8D64-4364BDB601FB}|Hilos\\Hilos.vbproj|d:\\documentos\\trabajos vb\\hilos\\hilos\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{C1D4BFA8-4176-45AB-8D64-4364BDB601FB}|Hilos\\Hilos.vbproj|solutionrelative:hilos\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1D4BFA8-4176-45AB-8D64-4364BDB601FB}|Hilos\\Hilos.vbproj|d:\\documentos\\trabajos vb\\hilos\\hilos\\frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{C1D4BFA8-4176-45AB-8D64-4364BDB601FB}|Hilos\\Hilos.vbproj|solutionrelative:hilos\\frmprincipal.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Application.Designer.vb",
+              "DocumentMoniker": "D:\\Documentos\\Trabajos VB\\Hilos\\Hilos\\My Project\\Application.Designer.vb",
+              "RelativeDocumentMoniker": "Hilos\\My Project\\Application.Designer.vb",
+              "ToolTip": "D:\\Documentos\\Trabajos VB\\Hilos\\Hilos\\My Project\\Application.Designer.vb",
+              "RelativeToolTip": "Hilos\\My Project\\Application.Designer.vb",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-20T18:22:29.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmPrincipal.vb",
+              "DocumentMoniker": "D:\\Documentos\\Trabajos VB\\Hilos\\Hilos\\FrmPrincipal.vb",
+              "RelativeDocumentMoniker": "Hilos\\FrmPrincipal.vb",
+              "ToolTip": "D:\\Documentos\\Trabajos VB\\Hilos\\Hilos\\FrmPrincipal.vb",
+              "RelativeToolTip": "Hilos\\FrmPrincipal.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-20T18:03:43.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmPrincipal.vb [Design]",
+              "DocumentMoniker": "D:\\Documentos\\Trabajos VB\\Hilos\\Hilos\\FrmPrincipal.vb",
+              "RelativeDocumentMoniker": "Hilos\\FrmPrincipal.vb",
+              "ToolTip": "D:\\Documentos\\Trabajos VB\\Hilos\\Hilos\\FrmPrincipal.vb [Design]",
+              "RelativeToolTip": "Hilos\\FrmPrincipal.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-20T18:00:49.002Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

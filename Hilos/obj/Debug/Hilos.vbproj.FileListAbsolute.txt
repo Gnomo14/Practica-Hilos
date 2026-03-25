@@ -1,0 +1,12 @@
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.vbproj.AssemblyReference.cache
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.FrmPrincipal.resources
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.Resources.resources
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.vbproj.GenerateResource.cache
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.vbproj.CoreCompileInputs.cache
+D:\Documentos\Trabajos VB\Hilos\Hilos\bin\Debug\Hilos.exe.config
+D:\Documentos\Trabajos VB\Hilos\Hilos\bin\Debug\Hilos.exe
+D:\Documentos\Trabajos VB\Hilos\Hilos\bin\Debug\Hilos.pdb
+D:\Documentos\Trabajos VB\Hilos\Hilos\bin\Debug\Hilos.xml
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.exe
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.xml
+D:\Documentos\Trabajos VB\Hilos\Hilos\obj\Debug\Hilos.pdb
